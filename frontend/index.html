@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Assess a loan profile, compare hypothetical applications and plan estimated repayment costs.">
+  <title>Credit Lens | Loan assessment</title>
+  <link rel="stylesheet" href="lending-club.css?v=6.0.0">
+  <script defer src="field-copy.js?v=5.7.0"></script>
+  <script defer src="repayment-planner.js?v=5.7.0"></script>
+  <script defer src="profile-import.js?v=5.7.0"></script>
+  <script defer src="browser_model.js?v=2"></script>
+  <script defer src="browser-runtime.js?v=2"></script>
+  <script defer src="lending-club-app.js?v=6.0.1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <aside class="sidebar">
+    <a class="brand" href="#assessment"><span class="brand-mark">CL</span><span>Credit Lens<small>Loan assessment workspace</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#assessment" data-route="assessment" aria-current="page">Assessment</a>
+      <a href="#compare" data-route="compare">Compare scenarios</a>
+      <a href="#planner" data-route="planner">Repayment planner</a>
+      <a href="#history" data-route="history">Saved assessments</a>
+      <a href="#about" data-route="about">About</a>
+    </nav>
+    <div class="sidebar-bottom"><p>Your assessment workspace</p><strong>Amounts in USD</strong></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar"><p>Workspace <span>/</span> <strong id="breadcrumb">Assessment</strong></p><div class="topbar-actions"><button type="button" class="secondary project-map-open" id="project-map-open">Project structure &amp; files</button><span class="connection" id="connection-status" role="status"><i></i>Connecting…</span></div></header>
+    <div class="view" data-view="assessment" id="assessment">
+      <header class="page-title assessment-title"><div><p class="eyebrow">ASSESSMENT</p><h1>Loan assessment</h1><p>Enter an applicant’s details to assess approval and repayment.</p></div></header>
+      <section class="storage-banner" aria-label="Assessment saving"><div><strong id="storage-title">Assessment saving</strong><p id="storage-status" role="status">Checking that your results can be saved…</p></div><button type="button" id="retry-storage" class="secondary" hidden>Retry connection</button></section>
+      <div class="tool-shortcuts" aria-label="Explore your loan options">
+        <a href="#compare"><strong>Compare what-if scenarios</strong><span>Explore a different amount or financial profile.</span></a>
+        <a href="#planner"><strong>Plan your repayments</strong><span>Estimate monthly payments and the full loan cost.</span></a>
+      </div>
+      <div class="section-heading"><div><h2>Applicant profile</h2><p>Use annual income and requested principal in US dollars. Presets are illustrative, not personal recommendations.</p></div><div class="preset-actions"><button type="button" id="load-example" class="secondary">Load verified example</button><button type="button" id="load-preset-small" class="secondary">Smaller loan preset</button><button type="button" id="load-preset-large" class="secondary">Higher income preset</button></div></div>
+      <div class="assessment-grid">
+        <form id="assessment-form" class="surface" aria-describedby="required-fields-note">
+          <p id="required-fields-note" class="required-fields-note">Fields labelled <strong>Required</strong> must be completed. Other application details are optional.</p>
+          <fieldset><legend>Loan &amp; income</legend><div class="fields" id="loan-fields"></div></fieldset>
+          <fieldset><legend>Credit profile</legend><div class="fields" id="credit-fields"></div></fieldset>
+          <fieldset><legend>Application details</legend><div class="fields" id="category-fields"></div></fieldset>
+          <details class="profile-import"><summary>Import a simplified or full profile as JSON</summary><p class="field-note">A simplified profile uses the visible fields only. A full profile can also include the additional bureau fields listed below; imported values stay attached to the assessment even though they are not shown in the simplified form. Omitted optional values use the model’s training-time preprocessing.</p><p id="profile-import-fields" class="field-note"></p><label class="json-label" for="profile-json">Applicant fields<textarea id="profile-json" rows="7" spellcheck="false" placeholder='{"loan_amount": 15000, "dti_percent": 20, "state": "CA"}'></textarea></label><div class="form-actions"><button type="button" id="apply-json" class="secondary">Apply JSON to form</button></div><p id="json-status" class="field-note" role="status"></p><p id="profile-import-summary" class="field-note" role="status">Connect to the assessment service to see which additional fields are available.</p></details>
+          <div class="form-actions"><button type="submit" id="submit-assessment" class="primary" disabled>Predict and save</button><button type="button" id="clear-form" class="text-button">Clear profile</button></div>
+          <p class="field-note">When assessment storage is available, submitting saves the applicant details and results. Otherwise, only the prediction is shown.</p><p id="form-status" class="form-status" role="status"></p>
+        </form>
+        <aside class="result-column" aria-label="Assessment results and tools">
+          <section class="surface result-card"><div class="result-heading"><h2>Assessment result</h2><button type="button" id="download-result" class="text-button" hidden>Download JSON</button></div><div id="assessment-result" aria-live="polite"><div class="empty-result"><span aria-hidden="true">CL</span><h3>Start with a profile.</h3><p>Enter applicant details or load an example, then select Predict and save.</p></div></div></section>
+          <section class="surface mini-planner" aria-labelledby="mini-planner-title">
+            <div class="result-heading"><h2 id="mini-planner-title">Quick repayment estimate</h2></div>
+            <p class="field-note">A fixed-rate estimate only; use the full planner for term comparisons and budget context.</p>
+            <form id="mini-planner-form">
+              <label for="mini-planner-amount">Loan amount (USD)<input id="mini-planner-amount" type="number" min="0.01" step="any" value="10000" required></label>
+              <div class="mini-planner-fields"><label for="mini-planner-rate">Annual rate (%)<input id="mini-planner-rate" type="number" min="0" max="100" step="any" value="12" required></label><label for="mini-planner-term">Months<input id="mini-planner-term" type="number" min="1" max="600" step="1" value="36" required></label></div>
+              <button type="submit" class="secondary">Estimate payment</button>
+              <p id="mini-planner-result" class="mini-planner-result" role="status">Enter terms to estimate a monthly payment.</p>
+            </form>
+            <a class="tool-inline-link" href="#planner">Open full repayment planner</a>
+          </section>
+          <section class="surface dashboard-revisions">
+            <div class="result-heading"><h2>Revision timeline</h2></div>
+            <p id="dashboard-revision-status" class="field-note" role="status">Save an assessment to see its revision history here.</p>
+            <ol id="dashboard-revision-list" class="revision-list"></ol>
+          </section>
+        </aside>
+      </div>
+    </div>
+    <div class="view" data-view="compare" id="compare" hidden>
+      <header class="page-title"><div><p class="eyebrow">EXPLORE YOUR OPTIONS</p><h1>What-if comparison</h1><p>Compare your current profile with hypothetical alternatives using the same historical models.</p></div></header>
+      <div class="tool-intro"><p>Start with your assessment, then change the requested amount, income or debt-to-income ratio. Other profile details stay fixed. These comparisons do not save or update your assessment records.</p></div>
+      <div class="comparison-setup">
+        <section class="surface baseline-panel" aria-labelledby="comparison-baseline-title">
+          <span class="tool-kicker">YOUR STARTING POINT</span><h2 id="comparison-baseline-title">Current profile</h2>
+          <p>Use the values currently entered on the Assessment page. A saved result is scored again for this comparison.</p>
+          <button type="button" class="secondary" id="comparison-use-profile" disabled>Use current assessment</button>
+          <div id="comparison-baseline" class="baseline-summary"><p>No profile selected yet. Complete the required assessment fields or load an example.</p></div>
+          <a href="#assessment" class="tool-inline-link">Review assessment fields</a>
+        </section>
+        <form id="comparison-form" class="surface" aria-describedby="comparison-assumptions">
+          <div class="section-heading"><div><h2>Your alternatives</h2><p>Change one input at a time to inspect its effect.</p></div></div>
+          <fieldset id="comparison-fields" disabled>
+            <label class="tool-toggle"><input type="checkbox" id="comparison-include-b">Include a second alternative</label>
+            <div class="scenario-input-grid" id="scenario-input-grid" data-count="1">
+              <fieldset class="scenario-input-card"><legend>Alternative A</legend>
+                <label for="scenario-a-amount">Requested amount (USD)<input id="scenario-a-amount" type="number" min="0" max="1000000000" step="any" required></label>
+                <label for="scenario-a-income">Yearly income (USD)<input id="scenario-a-income" type="number" min="0" max="1000000000" step="any" required></label>
+                <label for="scenario-a-dti">Debt-to-income (%)<input id="scenario-a-dti" type="number" min="0" max="100" step="any" required></label>
+              </fieldset>
+              <fieldset class="scenario-input-card" id="scenario-b-fields" disabled hidden><legend>Alternative B</legend>
+                <label for="scenario-b-amount">Requested amount (USD)<input id="scenario-b-amount" type="number" min="0" max="1000000000" step="any" required></label>
+                <label for="scenario-b-income">Yearly income (USD)<input id="scenario-b-income" type="number" min="0" max="1000000000" step="any" required></label>
+                <label for="scenario-b-dti">Debt-to-income (%)<input id="scenario-b-dti" type="number" min="0" max="100" step="any" required></label>
+              </fieldset>
+            </div>
+          </fieldset>
+          <div class="form-actions"><button class="primary" type="submit" id="comparison-run" disabled>Compare scenarios</button></div>
+          <p class="field-note" id="comparison-assumptions">Use hypothetical values for exploration and accurate information on a real application. A change in a model score does not establish cause or guarantee a lender’s decision.</p>
+          <p class="form-status" id="comparison-status" role="status">Connect to the service and choose your starting profile.</p>
+        </form>
+      </div>
+      <section class="comparison-results" id="comparison-results" aria-label="Scenario comparison results" aria-live="polite">
+        <div class="tool-empty"><h2>See the differences side by side</h2><p>Choose a starting profile and compare an alternative to see decisions and probability changes here.</p></div>
+      </section>
+      <p class="tool-footnote">Estimates use historical US Lending Club data. The simplified application uses the model’s missing-value handling for additional bureau details. Individual probabilities are model outputs, not verified personal approval odds.</p>
+    </div>
+    <div class="view" data-view="planner" id="planner" hidden>
+      <header class="page-title"><div><p class="eyebrow">UNDERSTAND THE COST</p><h1>Repayment planner</h1><p>Explore estimated monthly payments, total interest and the effect on your budget.</p></div></header>
+      <div class="tool-intro"><p>Use a lender’s quoted interest rate and your chosen term. This calculator works independently of the model predictions and does not save your budget details.</p></div>
+      <div class="planner-layout">
+        <form id="planner-form" class="surface" aria-describedby="planner-assumptions">
+          <div class="section-heading"><div><h2>Loan details</h2><p>Amounts in US dollars. All loan details are required.</p></div></div>
+          <div class="fields planner-fields">
+            <label for="planner-amount">Loan amount (USD)<input id="planner-amount" type="number" min="0.01" max="1000000000" step="any" required placeholder="e.g. 10000"></label>
+            <label for="planner-rate">Annual interest rate (%)<input id="planner-rate" type="number" min="0" max="100" step="any" required placeholder="Use your quoted rate"></label>
+            <label for="planner-term">Repayment period (months)<input id="planner-term" type="number" min="1" max="600" step="1" required value="36"></label>
+          </div>
+          <button type="button" class="text-button" id="planner-use-assessment">Use assessment amount</button>
+          <div class="planner-options">
+            <label class="tool-toggle"><input type="checkbox" id="planner-compare">Compare another repayment period</label>
+            <div id="planner-alternative-fields" class="planner-extra" hidden><label for="planner-alternative-term">Alternative period (months)<input id="planner-alternative-term" type="number" min="1" max="600" step="1" value="60" required disabled></label></div>
+            <label class="tool-toggle"><input type="checkbox" id="planner-budget">Include my monthly budget</label>
+            <div id="planner-budget-fields" class="planner-extra" hidden>
+              <p class="field-note">Use monthly take-home income after tax. Include existing debts and living costs separately; use 0 when there is no expense.</p>
+              <div class="fields">
+                <label for="planner-income">Take-home income per month (USD)<input id="planner-income" type="number" min="0.01" max="1000000000" step="any" required disabled></label>
+                <label for="planner-existing-debt">Existing debt payments per month (USD)<input id="planner-existing-debt" type="number" min="0" max="1000000000" step="any" required disabled></label>
+                <label for="planner-living-costs">Living costs per month (USD)<input id="planner-living-costs" type="number" min="0" max="1000000000" step="any" required disabled></label>
+              </div>
+            </div>
+          </div>
+          <div class="form-actions"><button type="submit" class="primary">Calculate repayment</button></div>
+          <p id="planner-status" class="form-status" role="status">Enter your loan details to calculate an estimate.</p>
+          <p id="planner-assumptions" class="field-note">Assumes a fixed annual interest rate, equal monthly payments and no fees, insurance, taxes or early repayments. The rate is not APR. Estimates may differ from a lender’s rounded payment schedule.</p>
+        </form>
+        <section id="planner-results" class="planner-results" aria-label="Repayment estimates" aria-live="polite"><div class="tool-empty"><h2>Your repayment estimate</h2><p>See the monthly payment and full repayment cost. Add a second term to compare the trade-off.</p></div></section>
+      </div>
+    </div>
+    <div class="view" data-view="history" id="history" hidden>
+      <header class="page-title"><div><p class="eyebrow">SAVED ASSESSMENTS</p><h1>All assessment records</h1><p>View and manage assessments saved by the configured storage mode.</p></div><div class="history-actions"><button type="button" id="create-assessment" class="primary">Create assessment</button><button type="button" id="refresh-history" class="secondary">Refresh records</button></div></header>
+      <section class="surface history-surface"><div class="section-heading"><div><h2>Assessment history</h2><p id="history-access-note">Records are shared with anyone using this local app. Use sample data only.</p></div><span id="history-total" class="record-count"></span></div><div class="history-data-actions" id="history-data-actions" hidden><button type="button" id="export-browser-records" class="secondary">Export records JSON</button><label class="secondary file-import-button" for="import-browser-records">Import records JSON<input type="file" id="import-browser-records" accept="application/json,.json"></label><p class="field-note">Import merges records by ID. An imported ID replaces its existing version and revision history.</p></div><p id="history-status" class="form-status" role="status">Assessment storage unavailable.</p><div id="history-content"></div><div id="history-pagination" class="history-pagination" hidden><button type="button" id="history-previous" class="secondary">Previous</button><span id="history-page" aria-live="polite"></span><button type="button" id="history-next" class="secondary">Next</button></div></section>
+    </div>
+    <div class="view" data-view="about" id="about" hidden>
+      <header class="page-title about-title"><div><p class="eyebrow">ABOUT</p><h1>About Credit Lens</h1><p>The resources, models and evaluation behind your assessments.</p></div><img class="title-image" src="assets/workplace.jpg" alt="A bright shared workspace" loading="lazy"></header>
+      <section id="overview" class="surface about-intro about-hero">
+        <div class="about-hero-copy">
+          <p class="eyebrow">PROJECT OVERVIEW</p>
+          <h2>Two loan questions, one transparent workflow.</h2>
+          <p>Credit Lens helps loan seekers explore an application through two distinct estimates: historical approval and repayment risk. Compare hypothetical profiles, plan repayment costs and keep a reviewable assessment record.</p>
+          <p class="about-scope">Built on historical US Lending Club data—USD, US states and FICO—the scores describe US test cohorts. Applying this approach in India would require locally relevant data and evaluation. This is a reviewable educational prototype, not a lender’s eligibility decision or financial advice.</p>
+        </div>
+        <ol class="about-flow" aria-label="Credit Lens assessment workflow">
+          <li><span>01</span><div><strong>Applicant profile</strong><small>Application-time details</small></div></li>
+          <li><span>02</span><div><strong>Historical approval</strong><small>Decision Tree · amount, DTI, state</small></div></li>
+          <li><span>03</span><div><strong>Repayment risk</strong><small>Random Forest · resolved accepted loans</small></div></li>
+          <li><span>04</span><div><strong>Explain and save</strong><small>Decision, probability details and record</small></div></li>
+        </ol>
+      </section>
+      <section class="about-highlights" aria-labelledby="distinctive-heading">
+        <header class="about-section-heading"><p class="eyebrow">PROJECT CONTRIBUTION</p><h2 id="distinctive-heading">What makes Credit Lens distinctive</h2><p>The value is in connecting the modelling choices to a clear, reviewable user experience—not in claiming a new machine-learning algorithm.</p></header>
+        <div class="about-highlight-grid">
+          <article class="surface"><span class="highlight-label">01 / SEPARATE TARGETS</span><h3>Approval and repayment are different questions</h3><p>One model predicts historical acceptance; the other estimates default risk from accepted loans with known outcomes. A final repayment Yes is gated on approval.</p></article>
+          <article class="surface"><span class="highlight-label">COMPARE OPTIONS</span><h3>Explore a different application</h3><p>Compare a starting profile with up to two hypothetical alternatives. See which inputs changed and how both model estimates respond, without overwriting a saved assessment.</p><a class="tool-inline-link" href="#compare">Compare scenarios</a></article>
+          <article class="surface"><span class="highlight-label">PLAN REPAYMENT</span><h3>Understand payments and total cost</h3><p>Estimate monthly repayments from a quoted interest rate, compare two loan terms and see the remaining monthly budget using your own expenses.</p><a class="tool-inline-link" href="#planner">Open repayment planner</a></article>
+        </div>
+      </section>
+      <nav class="about-nav" aria-label="About sections"><a href="#overview">Overview</a><a href="#metrics">Performance</a><a href="#dataset">Data &amp; resources</a><a href="#methodology">How it works</a></nav>
+      <section id="metrics" class="about-section" aria-labelledby="performance-heading">
+        <header class="about-section-heading"><p class="eyebrow">PERFORMANCE</p><h2 id="performance-heading">What the scores show—and what they don’t</h2><p>Results for each model on the recorded test cohorts, before the application’s approval-to-repayment rule. Accuracy alone can hide missed defaults, so read it alongside recall and the types of errors.</p></header>
+      <div class="summary-grid" id="summary-cards" aria-label="Current model evaluation"><div class="summary-card"><span>Approval test accuracy</span><strong>—</strong><p>Loading current model</p></div><div class="summary-card"><span>Repayment test accuracy</span><strong>—</strong><p>Loading current model</p></div><div class="summary-card"><span>Training data</span><strong>Lending Club</strong><p>Real historical records · USD</p></div></div>
+        <p id="performance-context" class="performance-context">Loading performance context…</p>
+        <p id="benchmark-note" class="benchmark-note" hidden></p>
+        <details class="about-details"><summary>Detailed performance and evaluation</summary><div id="metrics-content"><div class="surface"><p>Loading model metrics…</p></div></div></details>
+      </section>
+      <section id="dataset" class="about-section" aria-labelledby="resources-heading">
+        <header class="about-section-heading"><p class="eyebrow">DATA &amp; RESOURCES</p><h2 id="resources-heading">What powers Credit Lens</h2><p>Historical application records, saved model resources and the tools used by this workspace.</p></header>
+        <details class="about-details"><summary>Explore dataset and preparation</summary><div id="dataset-content"><section class="surface"><p>Loading dataset details…</p></section></div></details>
+        <div class="resource-grid">
+          <section class="surface resource-card"><span class="resource-label">PREDICTION</span><h3>scikit-learn</h3><p>The saved Decision Tree and Random Forest models include the settings used to prepare applicant data and produce the assessment results.</p></section>
+          <section class="surface resource-card"><span class="resource-label">APPLICATION &amp; RECORDS</span><h3>FastAPI &amp; MySQL</h3><p>The local application receives applicant details, runs the saved models and stores complete inputs and results in linked database tables. Static browser mode uses the bundled model and this browser’s localStorage.</p></section>
+          <section class="surface resource-card"><span class="resource-label">DEVELOPER RESOURCE</span><h3>API documentation</h3><p>Explore the input schema, model metrics and assessment endpoints for the connected service.</p><a id="api-docs" href="https://credit-lens-ml-api.vercel.app/docs" target="_blank" rel="noopener">Open API documentation</a></section>
+        </div>
+      </section>
+      <section id="methodology" class="about-section" aria-labelledby="methodology-heading">
+        <header class="about-section-heading"><p class="eyebrow">HOW IT WORKS</p><h2 id="methodology-heading">From applicant inputs to a decision</h2><p>See which model reads each input, how its probability becomes a decision, and where the historical outcomes stop being informative.</p></header>
+        <section class="surface input-map">
+          <div class="input-map-heading"><p class="eyebrow">INPUT → MODEL → OUTPUT</p><h3>Different questions use different evidence</h3><p>A changed input can shift a model probability through learned patterns and interactions. The effect is not necessarily one-directional or causal.</p></div>
+          <div class="input-map-grid">
+            <article><span class="model-label">MODEL 1 · APPROVAL</span><h3>Decision Tree</h3><p><strong>Inputs:</strong> requested loan amount, debt-to-income ratio and US state.</p><p><strong>Output:</strong> probability of matching historical acceptance; a fixed validation-selected cutoff turns it into Yes or No. Other profile fields do not affect this model’s approval score.</p></article>
+            <article><span class="model-label blue">MODEL 2 · REPAYMENT</span><h3>Random Forest</h3><p><strong>Inputs:</strong> the broader application-time numeric and categorical profile, including credit and bureau fields where available.</p><p><strong>Output:</strong> estimated default risk learned only from accepted loans with resolved outcomes. The final repayment decision is Yes only when approval is Yes and risk is below its cutoff.</p></article>
+          </div>
+          <p class="input-map-note">This version explains the model inputs and decision rule; it does not calculate per-applicant feature attributions. A prediction should not be read as proof that one field caused the result.</p>
+        </section>
+        <div class="method-grid">
+          <section class="surface"><h2>What the labels mean</h2><p>Historical acceptance reflects decisions present in the Lending Club archives; it does not establish current bank eligibility. For repayment, Fully Paid is the non-default class, while Charged Off and Default are default outcomes.</p><p>Repayment outcomes for rejected applicants and unresolved loans are unavailable, so those groups cannot answer the repayment question.</p></section>
+          <section class="surface"><h2>Preparation and missing fields</h2><p>Application-time numeric and categorical fields form the input. Training-derived imputation and encoding are part of the saved model pipeline. Empty bureau fields use training medians or the model’s learned missing-value handling.</p><p>Post-loan payment, recovery and settlement fields are excluded. Complete stored prediction records include imputed fields and inputs outside the observed training ranges.</p></section>
+          <section class="surface"><h2>Validation and test protocol</h2><p>The deployed pair uses a seeded, stratified random split of the real-data quarter sample. Model and cutoff choices use validation data. Reported test results use fixed cutoffs.</p><p>Random cohorts share calendar periods. A separate chronological experiment evaluates later applications. Performance reporting includes minority-class recall because overall accuracy depends strongly on the class mix.</p></section>
+        </div>
+      </section>
+    </div>
+    <footer><strong>Credit Lens</strong><span>Loan assessment workspace · USD</span></footer>
+  </main>
+  <dialog id="record-dialog" class="record-dialog" aria-labelledby="record-dialog-title">
+    <section class="record-dialog-card">
+      <header class="record-dialog-heading">
+        <div><p class="eyebrow">SAVED ASSESSMENT</p><h2 id="record-dialog-title">Assessment details</h2></div>
+        <button type="button" id="close-record-dialog" class="secondary">Close</button>
+      </header>
+      <div id="record-dialog-content"></div>
+    </section>
+  </dialog>
+  <dialog id="project-map-dialog" class="record-dialog project-map-dialog" aria-labelledby="project-map-title">
+    <section class="record-dialog-card">
+      <header class="record-dialog-heading"><div><p class="eyebrow">PROJECT FILES</p><h2 id="project-map-title">Project structure &amp; files</h2></div><button type="button" class="secondary" id="project-map-close">Close</button></header>
+      <p class="field-note">This frontend can run offline from local files using its bundled model and this browser’s storage. A local Python + MySQL API is optional.</p>
+      <div class="project-map-tree">
+        <details open><summary>.github/</summary><ul><li><code>workflows/pages.yml</code> — deploys the static frontend on pushes to main.</li></ul></details>
+        <details open><summary>app/</summary><ul><li><code>main.py</code>, <code>inference.py</code>, <code>decision_policy.py</code> — API, model scoring and decision policy.</li><li><code>database.py</code>, <code>setup_database.py</code> — storage and setup logic.</li><li><details><summary>database/</summary><ul><li><code>schema.sql</code> — database tables and indexes.</li><li><code>setup_passwordless.sql</code> — local MySQL setup.</li></ul></details></li><li><code>run_local.py</code>, <code>requirements*.txt</code>, <code>.python-version</code>, <code>.env.example</code>, <code>.gitignore</code>.</li></ul></details>
+        <details open><summary>docs/</summary><ul><li><code>ARCHITECTURE.md</code>, <code>ML_TRAINING.md</code>, <code>MYSQL_SETUP.md</code>.</li></ul></details>
+        <details open><summary>frontend/</summary><ul><li><code>index.html</code>, <code>lending-club-app.js</code>, <code>lending-club.css</code> — interface, app behavior and theme.</li><li><code>browser_model.js</code>, <code>browser-runtime.js</code> — static inference and browser storage.</li><li><code>field-copy.js</code>, <code>profile-import.js</code>, <code>repayment-planner.js</code> — UI helpers.</li><li><details><summary>assets/</summary><ul><li><code>workplace.jpg</code></li></ul></details></li></ul></details>
+        <details open><summary>models/</summary><ul><li><code>model.pkl</code>, <code>metrics.json</code>, <code>example_input.json</code>.</li><li><code>export_browser_model.py</code> and <code>train_and_evaluate.py</code>.</li><li><code>requirements.txt</code></li></ul></details>
+        <details open><summary>tests/</summary><ul><li><code>test_integration.py</code> — FastAPI, persistence and planner coverage.</li><li><code>browser-runtime.test.js</code> — model parity, browser CRUD and backup checks.</li></ul></details>
+        <p><strong>Root files:</strong> <code>README.md</code>, <code>.gitignore</code>, <code>index.html</code>.</p>
+      </div>
+      <a class="tool-inline-link" href="https://srisaisujithai-debug.github.io/project-school-2026/" target="_blank" rel="noreferrer">Open the hosted browser demo</a>
+    </section>
+  </dialog>
+</body>
+</html>

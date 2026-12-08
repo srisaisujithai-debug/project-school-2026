@@ -1,0 +1,10 @@
+app/
+models/
+tests/
+docs/
+project_navigator/
+README.md
+**/.env
+**/.venv
+**/__pycache__
+*.pyc

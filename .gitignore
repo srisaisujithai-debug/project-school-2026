@@ -1,0 +1,37 @@
+# Local environment files; keep safe templates
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Virtual environments and Python-generated files
+.venv*/
+venv/
+**/.venv*/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.log
+
+# Raw data and generated training outputs
+/data/
+/datasets/
+/training-output/
+**/training-output/
+/models/outputs/
+/models/candidate*
+
+# Local operating-system files
+.DS_Store

@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pymysql
+python-dotenv
+joblib
+scikit-learn==1.6.1
+numpy==2.0.2
+pydantic

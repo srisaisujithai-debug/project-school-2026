@@ -1,0 +1,3621 @@
+{
+  "title": "CREDIT LENS (EVE) — Complete Project Code Navigator & Technical Reference Manual",
+  "generated": "2026-12-08",
+  "project_root": ".",
+  "git_commit": "unavailable (project folder is not a Git checkout)",
+  "files": [
+    {
+      "path": "README.md",
+      "hash": "196f3314423df33d7b6985702ae4792dcacbdbb50ab2be58a8a7c2b7fc3ab43d",
+      "line_count": 149,
+      "sections": [
+        {
+          "start": 1,
+          "end": 40,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-README_MD-001"
+        },
+        {
+          "start": 41,
+          "end": 80,
+          "name": "Supporting code 41-80",
+          "kind": "Code block",
+          "id": "SRC-README_MD-002"
+        },
+        {
+          "start": 81,
+          "end": 120,
+          "name": "Supporting code 81-120",
+          "kind": "Code block",
+          "id": "SRC-README_MD-003"
+        },
+        {
+          "start": 121,
+          "end": 149,
+          "name": "Supporting code 121-149",
+          "kind": "Code block",
+          "id": "SRC-README_MD-004"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/.env.example",
+      "hash": "cfdd0dd427077a8b49ce527f4c1c5ab493f6deb3253a919db327d86ba78fd3b3",
+      "line_count": 6,
+      "sections": [
+        {
+          "start": 1,
+          "end": 6,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_ENV_EXAMPLE-001"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/requirements.txt",
+      "hash": "ccab51259940f17bf08b320d251a34373549493577270f8494a6e07e7c131033",
+      "line_count": 9,
+      "sections": [
+        {
+          "start": 1,
+          "end": 9,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_REQUIREMENTS_TXT-001"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/main.py",
+      "hash": "692f041f83c79681d907749b48b58bb772d0d41a1b52d824d01f7d52bf7abe5d",
+      "line_count": 332,
+      "sections": [
+        {
+          "start": 1,
+          "end": 35,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-001"
+        },
+        {
+          "start": 36,
+          "end": 36,
+          "name": "AssessmentRequest",
+          "kind": "Class",
+          "id": "SRC-APP_MAIN_PY-002"
+        },
+        {
+          "start": 37,
+          "end": 41,
+          "name": "Supporting code 37-41",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-003"
+        },
+        {
+          "start": 42,
+          "end": 42,
+          "name": "AssessmentUpdateRequest",
+          "kind": "Class",
+          "id": "SRC-APP_MAIN_PY-004"
+        },
+        {
+          "start": 43,
+          "end": 46,
+          "name": "Supporting code 43-46",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-005"
+        },
+        {
+          "start": 47,
+          "end": 50,
+          "name": "browser_token",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-006"
+        },
+        {
+          "start": 51,
+          "end": 52,
+          "name": "Supporting code 51-52",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-007"
+        },
+        {
+          "start": 53,
+          "end": 53,
+          "name": "FiniteInput",
+          "kind": "Class",
+          "id": "SRC-APP_MAIN_PY-008"
+        },
+        {
+          "start": 54,
+          "end": 57,
+          "name": "Supporting code 54-57",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-009"
+        },
+        {
+          "start": 58,
+          "end": 63,
+          "name": "FiniteInput.reject_boolean_numbers",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-010"
+        },
+        {
+          "start": 64,
+          "end": 65,
+          "name": "Supporting code 64-65",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-011"
+        },
+        {
+          "start": 66,
+          "end": 76,
+          "name": "validation_details",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-012"
+        },
+        {
+          "start": 77,
+          "end": 78,
+          "name": "Supporting code 77-78",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-013"
+        },
+        {
+          "start": 79,
+          "end": 94,
+          "name": "create_input_model",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-014"
+        },
+        {
+          "start": 95,
+          "end": 96,
+          "name": "Supporting code 95-96",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-015"
+        },
+        {
+          "start": 97,
+          "end": 329,
+          "name": "create_app",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-016"
+        },
+        {
+          "start": 165,
+          "end": 167,
+          "name": "request_validation_error",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-017"
+        },
+        {
+          "start": 170,
+          "end": 174,
+          "name": "private_assessment_responses",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-018"
+        },
+        {
+          "start": 177,
+          "end": 181,
+          "name": "storage_unavailable",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-019"
+        },
+        {
+          "start": 184,
+          "end": 186,
+          "name": "assessment_conflict",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-020"
+        },
+        {
+          "start": 188,
+          "end": 190,
+          "name": "require_shared_records",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-021"
+        },
+        {
+          "start": 192,
+          "end": 203,
+          "name": "validate_categories",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-022"
+        },
+        {
+          "start": 208,
+          "end": 209,
+          "name": "home",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-023"
+        },
+        {
+          "start": 212,
+          "end": 219,
+          "name": "health",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-024"
+        },
+        {
+          "start": 222,
+          "end": 223,
+          "name": "metrics",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-025"
+        },
+        {
+          "start": 226,
+          "end": 227,
+          "name": "schema",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-026"
+        },
+        {
+          "start": 230,
+          "end": 231,
+          "name": "example_input",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-027"
+        },
+        {
+          "start": 234,
+          "end": 236,
+          "name": "predict",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-028"
+        },
+        {
+          "start": 239,
+          "end": 251,
+          "name": "create_assessment",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-029"
+        },
+        {
+          "start": 254,
+          "end": 259,
+          "name": "list_assessments",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-030"
+        },
+        {
+          "start": 262,
+          "end": 270,
+          "name": "get_assessment",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-031"
+        },
+        {
+          "start": 274,
+          "end": 279,
+          "name": "get_assessment_revisions",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-032"
+        },
+        {
+          "start": 282,
+          "end": 297,
+          "name": "update_assessment",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-033"
+        },
+        {
+          "start": 300,
+          "end": 304,
+          "name": "delete_assessment",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-034"
+        },
+        {
+          "start": 307,
+          "end": 315,
+          "name": "openapi",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-035"
+        },
+        {
+          "start": 327,
+          "end": 328,
+          "name": "dashboard",
+          "kind": "Function",
+          "id": "SRC-APP_MAIN_PY-036"
+        },
+        {
+          "start": 330,
+          "end": 332,
+          "name": "Supporting code 330-332",
+          "kind": "Code block",
+          "id": "SRC-APP_MAIN_PY-037"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/inference.py",
+      "hash": "df06539b5b6f99dd3b974285d65e55c941c9649a92eeffbeff7f6bf939706b79",
+      "line_count": 94,
+      "sections": [
+        {
+          "start": 1,
+          "end": 12,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_INFERENCE_PY-001"
+        },
+        {
+          "start": 13,
+          "end": 19,
+          "name": "category_code",
+          "kind": "Function",
+          "id": "SRC-APP_INFERENCE_PY-002"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "name": "Supporting code 20-21",
+          "kind": "Code block",
+          "id": "SRC-APP_INFERENCE_PY-003"
+        },
+        {
+          "start": 22,
+          "end": 27,
+          "name": "raw_vector",
+          "kind": "Function",
+          "id": "SRC-APP_INFERENCE_PY-004"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "name": "Supporting code 28-29",
+          "kind": "Code block",
+          "id": "SRC-APP_INFERENCE_PY-005"
+        },
+        {
+          "start": 30,
+          "end": 56,
+          "name": "risk_values",
+          "kind": "Function",
+          "id": "SRC-APP_INFERENCE_PY-006"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "name": "Supporting code 57-58",
+          "kind": "Code block",
+          "id": "SRC-APP_INFERENCE_PY-007"
+        },
+        {
+          "start": 59,
+          "end": 94,
+          "name": "score",
+          "kind": "Function",
+          "id": "SRC-APP_INFERENCE_PY-008"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/decision_policy.py",
+      "hash": "ef530c33b8503ed0994ae01a3c3ce8ac8a3cc19b9d661a5d06d1735a91a1cd80",
+      "line_count": 32,
+      "sections": [
+        {
+          "start": 1,
+          "end": 8,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_DECISION_POLICY_PY-001"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "name": "decision_policy_metadata",
+          "kind": "Function",
+          "id": "SRC-APP_DECISION_POLICY_PY-002"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "name": "Supporting code 11-12",
+          "kind": "Code block",
+          "id": "SRC-APP_DECISION_POLICY_PY-003"
+        },
+        {
+          "start": 13,
+          "end": 32,
+          "name": "apply_decision_policy",
+          "kind": "Function",
+          "id": "SRC-APP_DECISION_POLICY_PY-004"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/database.py",
+      "hash": "008f84623b5f6025d48684c8bf5fe36dd87241c5f89f3efb06b3f93ba7af66d1",
+      "line_count": 496,
+      "sections": [
+        {
+          "start": 1,
+          "end": 30,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-001"
+        },
+        {
+          "start": 31,
+          "end": 31,
+          "name": "StorageUnavailable",
+          "kind": "Class",
+          "id": "SRC-APP_DATABASE_PY-002"
+        },
+        {
+          "start": 32,
+          "end": 34,
+          "name": "Supporting code 32-34",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-003"
+        },
+        {
+          "start": 35,
+          "end": 35,
+          "name": "AssessmentConflict",
+          "kind": "Class",
+          "id": "SRC-APP_DATABASE_PY-004"
+        },
+        {
+          "start": 36,
+          "end": 75,
+          "name": "Supporting code 36-75",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-005"
+        },
+        {
+          "start": 76,
+          "end": 94,
+          "name": "Supporting code 76-94",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-006"
+        },
+        {
+          "start": 95,
+          "end": 114,
+          "name": "resolve_database_url",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-007"
+        },
+        {
+          "start": 115,
+          "end": 116,
+          "name": "Supporting code 115-116",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-008"
+        },
+        {
+          "start": 117,
+          "end": 118,
+          "name": "_json_copy",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-009"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "name": "Supporting code 119-120",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-010"
+        },
+        {
+          "start": 121,
+          "end": 125,
+          "name": "_same_inputs",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-011"
+        },
+        {
+          "start": 126,
+          "end": 127,
+          "name": "Supporting code 126-127",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-012"
+        },
+        {
+          "start": 128,
+          "end": 131,
+          "name": "_owner_hash",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-013"
+        },
+        {
+          "start": 132,
+          "end": 133,
+          "name": "Supporting code 132-133",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-014"
+        },
+        {
+          "start": 134,
+          "end": 138,
+          "name": "_assessment_update_lock_query",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-015"
+        },
+        {
+          "start": 139,
+          "end": 140,
+          "name": "Supporting code 139-140",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-016"
+        },
+        {
+          "start": 141,
+          "end": 145,
+          "name": "_iso_utc",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-017"
+        },
+        {
+          "start": 146,
+          "end": 147,
+          "name": "Supporting code 146-147",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-018"
+        },
+        {
+          "start": 148,
+          "end": 157,
+          "name": "_record",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-019"
+        },
+        {
+          "start": 158,
+          "end": 159,
+          "name": "Supporting code 158-159",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-020"
+        },
+        {
+          "start": 160,
+          "end": 172,
+          "name": "_summary",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-021"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "name": "Supporting code 173-174",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-022"
+        },
+        {
+          "start": 175,
+          "end": 175,
+          "name": "AssessmentStore",
+          "kind": "Class",
+          "id": "SRC-APP_DATABASE_PY-023"
+        },
+        {
+          "start": 176,
+          "end": 221,
+          "name": "AssessmentStore.__init__",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-024"
+        },
+        {
+          "start": 214,
+          "end": 217,
+          "name": "enable_foreign_keys",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-025"
+        },
+        {
+          "start": 222,
+          "end": 222,
+          "name": "Supporting code 222-222",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-026"
+        },
+        {
+          "start": 223,
+          "end": 224,
+          "name": "AssessmentStore._guard",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-027"
+        },
+        {
+          "start": 225,
+          "end": 225,
+          "name": "Supporting code 225-225",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-028"
+        },
+        {
+          "start": 226,
+          "end": 229,
+          "name": "AssessmentStore._require_engine",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-029"
+        },
+        {
+          "start": 230,
+          "end": 230,
+          "name": "Supporting code 230-230",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-030"
+        },
+        {
+          "start": 231,
+          "end": 243,
+          "name": "AssessmentStore.status",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-031"
+        },
+        {
+          "start": 244,
+          "end": 244,
+          "name": "Supporting code 244-244",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-032"
+        },
+        {
+          "start": 245,
+          "end": 254,
+          "name": "AssessmentStore.create_tables",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-033"
+        },
+        {
+          "start": 255,
+          "end": 255,
+          "name": "Supporting code 255-255",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-034"
+        },
+        {
+          "start": 256,
+          "end": 272,
+          "name": "AssessmentStore.get",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-035"
+        },
+        {
+          "start": 273,
+          "end": 273,
+          "name": "Supporting code 273-273",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-036"
+        },
+        {
+          "start": 274,
+          "end": 298,
+          "name": "AssessmentStore.list",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-037"
+        },
+        {
+          "start": 299,
+          "end": 299,
+          "name": "Supporting code 299-299",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-038"
+        },
+        {
+          "start": 300,
+          "end": 322,
+          "name": "AssessmentStore.list_all",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-039"
+        },
+        {
+          "start": 323,
+          "end": 323,
+          "name": "Supporting code 323-323",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-040"
+        },
+        {
+          "start": 324,
+          "end": 339,
+          "name": "AssessmentStore.get_any",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-041"
+        },
+        {
+          "start": 340,
+          "end": 340,
+          "name": "Supporting code 340-340",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-042"
+        },
+        {
+          "start": 341,
+          "end": 384,
+          "name": "AssessmentStore.update",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-043"
+        },
+        {
+          "start": 385,
+          "end": 385,
+          "name": "Supporting code 385-385",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-044"
+        },
+        {
+          "start": 386,
+          "end": 413,
+          "name": "AssessmentStore.get_revisions",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-045"
+        },
+        {
+          "start": 414,
+          "end": 414,
+          "name": "Supporting code 414-414",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-046"
+        },
+        {
+          "start": 415,
+          "end": 425,
+          "name": "AssessmentStore.delete_any",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-047"
+        },
+        {
+          "start": 426,
+          "end": 426,
+          "name": "Supporting code 426-426",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-048"
+        },
+        {
+          "start": 427,
+          "end": 491,
+          "name": "AssessmentStore.save",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-049"
+        },
+        {
+          "start": 492,
+          "end": 492,
+          "name": "Supporting code 492-492",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_PY-050"
+        },
+        {
+          "start": 493,
+          "end": 496,
+          "name": "AssessmentStore.close",
+          "kind": "Function",
+          "id": "SRC-APP_DATABASE_PY-051"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/run_local.py",
+      "hash": "91db428a211aa49eeded9f6c8b88f0f82f9ec89d95bb3299beea7d7cf62e9bfa",
+      "line_count": 30,
+      "sections": [
+        {
+          "start": 1,
+          "end": 11,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_RUN_LOCAL_PY-001"
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "name": "parse_args",
+          "kind": "Function",
+          "id": "SRC-APP_RUN_LOCAL_PY-002"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "name": "Supporting code 17-18",
+          "kind": "Code block",
+          "id": "SRC-APP_RUN_LOCAL_PY-003"
+        },
+        {
+          "start": 19,
+          "end": 26,
+          "name": "main",
+          "kind": "Function",
+          "id": "SRC-APP_RUN_LOCAL_PY-004"
+        },
+        {
+          "start": 27,
+          "end": 30,
+          "name": "Supporting code 27-30",
+          "kind": "Code block",
+          "id": "SRC-APP_RUN_LOCAL_PY-005"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/setup_database.py",
+      "hash": "88d84c9ec2593b51afa93d6708fe5de65e9db850bfa98337eb9ba28cd74bef0c",
+      "line_count": 8,
+      "sections": [
+        {
+          "start": 1,
+          "end": 8,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_SETUP_DATABASE_PY-001"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/database/schema.sql",
+      "hash": "1b4b1d9b90443acebabe65b6662fab8510d8d85770fc5aebb8fb7d8912a15699",
+      "line_count": 49,
+      "sections": [
+        {
+          "start": 1,
+          "end": 4,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_SCHEMA_SQL-001"
+        },
+        {
+          "start": 5,
+          "end": 13,
+          "name": "CREATE TABLE IF NOT EXISTS credit_lens_assessments (",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SCHEMA_SQL-002"
+        },
+        {
+          "start": 14,
+          "end": 14,
+          "name": "Supporting code 14-14",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_SCHEMA_SQL-003"
+        },
+        {
+          "start": 15,
+          "end": 24,
+          "name": "CREATE TABLE IF NOT EXISTS credit_lens_assessment_inputs (",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SCHEMA_SQL-004"
+        },
+        {
+          "start": 25,
+          "end": 25,
+          "name": "Supporting code 25-25",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_SCHEMA_SQL-005"
+        },
+        {
+          "start": 26,
+          "end": 38,
+          "name": "CREATE TABLE IF NOT EXISTS credit_lens_assessment_outputs (",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SCHEMA_SQL-006"
+        },
+        {
+          "start": 39,
+          "end": 39,
+          "name": "Supporting code 39-39",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_SCHEMA_SQL-007"
+        },
+        {
+          "start": 40,
+          "end": 49,
+          "name": "CREATE TABLE IF NOT EXISTS credit_lens_assessment_revisions (",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SCHEMA_SQL-008"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "app/database/setup_passwordless.sql",
+      "hash": "bc25628bba096d805af60ce1b00a3858115a398fbf7914fbf760ae8610d52ffe",
+      "line_count": 14,
+      "sections": [
+        {
+          "start": 1,
+          "end": 2,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-001"
+        },
+        {
+          "start": 3,
+          "end": 3,
+          "name": "CREATE DATABASE IF NOT EXISTS credit_lens CHARACTER SET utf8mb4 COLLATE utf",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-002"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "name": "CREATE USER IF NOT EXISTS 'credit_lens_app'@'127.0.0.1'",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-003"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "name": "CREATE USER IF NOT EXISTS 'credit_lens_app'@'localhost'",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-004"
+        },
+        {
+          "start": 8,
+          "end": 9,
+          "name": "ALTER USER 'credit_lens_app'@'127.0.0.1'",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-005"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "name": "ALTER USER 'credit_lens_app'@'localhost'",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-006"
+        },
+        {
+          "start": 12,
+          "end": 12,
+          "name": "GRANT ALL PRIVILEGES ON credit_lens.* TO 'credit_lens_app'@'127.0.0.1';",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-007"
+        },
+        {
+          "start": 13,
+          "end": 13,
+          "name": "GRANT ALL PRIVILEGES ON credit_lens.* TO 'credit_lens_app'@'localhost';",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-008"
+        },
+        {
+          "start": 14,
+          "end": 14,
+          "name": "FLUSH PRIVILEGES;",
+          "kind": "SQL",
+          "id": "SRC-APP_DATABASE_SETUP_PASSWORDLESS_SQL-009"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "frontend/index.html",
+      "hash": "d1a2abe6e5b19ced2868d85bbc7d54b2c490dcd8715bb7c4df7a8be0facb407e",
+      "line_count": 230,
+      "sections": [
+        {
+          "start": 1,
+          "end": 19,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-001"
+        },
+        {
+          "start": 20,
+          "end": 20,
+          "name": "nav",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-002"
+        },
+        {
+          "start": 21,
+          "end": 28,
+          "name": "Supporting code 21-28",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-003"
+        },
+        {
+          "start": 29,
+          "end": 29,
+          "name": "main",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-004"
+        },
+        {
+          "start": 30,
+          "end": 30,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-005"
+        },
+        {
+          "start": 31,
+          "end": 31,
+          "name": "Supporting code 31-31",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-006"
+        },
+        {
+          "start": 32,
+          "end": 32,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-007"
+        },
+        {
+          "start": 33,
+          "end": 33,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-008"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "name": "Supporting code 34-39",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-009"
+        },
+        {
+          "start": 40,
+          "end": 40,
+          "name": "form",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-010"
+        },
+        {
+          "start": 41,
+          "end": 44,
+          "name": "Supporting code 41-44",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-011"
+        },
+        {
+          "start": 45,
+          "end": 45,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-012"
+        },
+        {
+          "start": 46,
+          "end": 49,
+          "name": "Supporting code 46-49",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-013"
+        },
+        {
+          "start": 50,
+          "end": 50,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-014"
+        },
+        {
+          "start": 51,
+          "end": 51,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-015"
+        },
+        {
+          "start": 52,
+          "end": 53,
+          "name": "Supporting code 52-53",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-016"
+        },
+        {
+          "start": 54,
+          "end": 54,
+          "name": "form",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-017"
+        },
+        {
+          "start": 55,
+          "end": 61,
+          "name": "Supporting code 55-61",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-018"
+        },
+        {
+          "start": 62,
+          "end": 62,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-019"
+        },
+        {
+          "start": 63,
+          "end": 70,
+          "name": "Supporting code 63-70",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-020"
+        },
+        {
+          "start": 71,
+          "end": 71,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-021"
+        },
+        {
+          "start": 72,
+          "end": 73,
+          "name": "Supporting code 72-73",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-022"
+        },
+        {
+          "start": 74,
+          "end": 74,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-023"
+        },
+        {
+          "start": 75,
+          "end": 80,
+          "name": "Supporting code 75-80",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-024"
+        },
+        {
+          "start": 81,
+          "end": 81,
+          "name": "form",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-025"
+        },
+        {
+          "start": 82,
+          "end": 102,
+          "name": "Supporting code 82-102",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-026"
+        },
+        {
+          "start": 103,
+          "end": 103,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-027"
+        },
+        {
+          "start": 104,
+          "end": 108,
+          "name": "Supporting code 104-108",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-028"
+        },
+        {
+          "start": 109,
+          "end": 109,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-029"
+        },
+        {
+          "start": 110,
+          "end": 111,
+          "name": "Supporting code 110-111",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-030"
+        },
+        {
+          "start": 112,
+          "end": 112,
+          "name": "form",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-031"
+        },
+        {
+          "start": 113,
+          "end": 136,
+          "name": "Supporting code 113-136",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-032"
+        },
+        {
+          "start": 137,
+          "end": 137,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-033"
+        },
+        {
+          "start": 138,
+          "end": 140,
+          "name": "Supporting code 138-140",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-034"
+        },
+        {
+          "start": 141,
+          "end": 141,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-035"
+        },
+        {
+          "start": 142,
+          "end": 142,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-036"
+        },
+        {
+          "start": 143,
+          "end": 144,
+          "name": "Supporting code 143-144",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-037"
+        },
+        {
+          "start": 145,
+          "end": 145,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-038"
+        },
+        {
+          "start": 146,
+          "end": 146,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-039"
+        },
+        {
+          "start": 147,
+          "end": 159,
+          "name": "Supporting code 147-159",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-040"
+        },
+        {
+          "start": 160,
+          "end": 160,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-041"
+        },
+        {
+          "start": 161,
+          "end": 161,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-042"
+        },
+        {
+          "start": 162,
+          "end": 167,
+          "name": "Supporting code 162-167",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-043"
+        },
+        {
+          "start": 168,
+          "end": 168,
+          "name": "nav",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-044"
+        },
+        {
+          "start": 169,
+          "end": 169,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-045"
+        },
+        {
+          "start": 170,
+          "end": 170,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-046"
+        },
+        {
+          "start": 171,
+          "end": 173,
+          "name": "Supporting code 171-173",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-047"
+        },
+        {
+          "start": 174,
+          "end": 174,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-048"
+        },
+        {
+          "start": 175,
+          "end": 175,
+          "name": "Supporting code 175-175",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-049"
+        },
+        {
+          "start": 176,
+          "end": 176,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-050"
+        },
+        {
+          "start": 177,
+          "end": 177,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-051"
+        },
+        {
+          "start": 178,
+          "end": 178,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-052"
+        },
+        {
+          "start": 179,
+          "end": 179,
+          "name": "Supporting code 179-179",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-053"
+        },
+        {
+          "start": 180,
+          "end": 180,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-054"
+        },
+        {
+          "start": 181,
+          "end": 181,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-055"
+        },
+        {
+          "start": 182,
+          "end": 182,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-056"
+        },
+        {
+          "start": 183,
+          "end": 184,
+          "name": "Supporting code 183-184",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-057"
+        },
+        {
+          "start": 185,
+          "end": 185,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-058"
+        },
+        {
+          "start": 186,
+          "end": 186,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-059"
+        },
+        {
+          "start": 187,
+          "end": 187,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-060"
+        },
+        {
+          "start": 188,
+          "end": 195,
+          "name": "Supporting code 188-195",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-061"
+        },
+        {
+          "start": 196,
+          "end": 196,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-062"
+        },
+        {
+          "start": 197,
+          "end": 197,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-063"
+        },
+        {
+          "start": 198,
+          "end": 198,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-064"
+        },
+        {
+          "start": 199,
+          "end": 201,
+          "name": "Supporting code 199-201",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-065"
+        },
+        {
+          "start": 202,
+          "end": 202,
+          "name": "footer",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-066"
+        },
+        {
+          "start": 203,
+          "end": 204,
+          "name": "Supporting code 203-204",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-067"
+        },
+        {
+          "start": 205,
+          "end": 205,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-068"
+        },
+        {
+          "start": 206,
+          "end": 206,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-069"
+        },
+        {
+          "start": 207,
+          "end": 213,
+          "name": "Supporting code 207-213",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-070"
+        },
+        {
+          "start": 214,
+          "end": 214,
+          "name": "section",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-071"
+        },
+        {
+          "start": 215,
+          "end": 215,
+          "name": "header",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-072"
+        },
+        {
+          "start": 216,
+          "end": 217,
+          "name": "Supporting code 216-217",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-073"
+        },
+        {
+          "start": 218,
+          "end": 218,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-074"
+        },
+        {
+          "start": 219,
+          "end": 219,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-075"
+        },
+        {
+          "start": 220,
+          "end": 220,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-076"
+        },
+        {
+          "start": 221,
+          "end": 221,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-077"
+        },
+        {
+          "start": 222,
+          "end": 222,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-078"
+        },
+        {
+          "start": 223,
+          "end": 223,
+          "name": "details",
+          "kind": "HTML block",
+          "id": "SRC-FRONTEND_INDEX_HTML-079"
+        },
+        {
+          "start": 224,
+          "end": 230,
+          "name": "Supporting code 224-230",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_INDEX_HTML-080"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "frontend/lending-club-app.js",
+      "hash": "0b852c587271fbf4d1966df195a63573fc5a705a7142c327448bc3b4287def72",
+      "line_count": 1399,
+      "sections": [
+        {
+          "start": 1,
+          "end": 3,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-001"
+        },
+        {
+          "start": 4,
+          "end": 490,
+          "name": "get",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-002"
+        },
+        {
+          "start": 5,
+          "end": 490,
+          "name": "escaped",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-003"
+        },
+        {
+          "start": 8,
+          "end": 13,
+          "name": "percentage",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-004"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "name": "count",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-005"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "name": "readable",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-006"
+        },
+        {
+          "start": 49,
+          "end": 52,
+          "name": "localApi",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-007"
+        },
+        {
+          "start": 54,
+          "end": 68,
+          "name": "showLocalWorkspaceLink",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-008"
+        },
+        {
+          "start": 70,
+          "end": 73,
+          "name": "randomBytes",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-009"
+        },
+        {
+          "start": 75,
+          "end": 93,
+          "name": "clientIdentity",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-010"
+        },
+        {
+          "start": 95,
+          "end": 101,
+          "name": "assessmentId",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-011"
+        },
+        {
+          "start": 99,
+          "end": 103,
+          "name": "hex",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-012"
+        },
+        {
+          "start": 103,
+          "end": 105,
+          "name": "storageHeaders",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-013"
+        },
+        {
+          "start": 107,
+          "end": 110,
+          "name": "savedDate",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-014"
+        },
+        {
+          "start": 112,
+          "end": 114,
+          "name": "canSave",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-015"
+        },
+        {
+          "start": 116,
+          "end": 124,
+          "name": "updateSubmitButton",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-016"
+        },
+        {
+          "start": 126,
+          "end": 130,
+          "name": "setStatus",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-017"
+        },
+        {
+          "start": 132,
+          "end": 136,
+          "name": "connection",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-018"
+        },
+        {
+          "start": 138,
+          "end": 148,
+          "name": "apiError",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-019"
+        },
+        {
+          "start": 141,
+          "end": 150,
+          "name": "parts",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-020"
+        },
+        {
+          "start": 150,
+          "end": 178,
+          "name": "request",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-021"
+        },
+        {
+          "start": 155,
+          "end": 157,
+          "name": "cancel",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-022"
+        },
+        {
+          "start": 158,
+          "end": 177,
+          "name": "timeout",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-023"
+        },
+        {
+          "start": 162,
+          "end": 167,
+          "name": "data",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-024"
+        },
+        {
+          "start": 180,
+          "end": 212,
+          "name": "route",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-025"
+        },
+        {
+          "start": 214,
+          "end": 227,
+          "name": "fieldLabel",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-026"
+        },
+        {
+          "start": 229,
+          "end": 247,
+          "name": "numericField",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-027"
+        },
+        {
+          "start": 249,
+          "end": 269,
+          "name": "categoryField",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-028"
+        },
+        {
+          "start": 271,
+          "end": 279,
+          "name": "addFieldHelp",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-029"
+        },
+        {
+          "start": 281,
+          "end": 289,
+          "name": "buildForm",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-030"
+        },
+        {
+          "start": 283,
+          "end": 291,
+          "name": "byName",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-031"
+        },
+        {
+          "start": 291,
+          "end": 293,
+          "name": "knownFields",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-032"
+        },
+        {
+          "start": 295,
+          "end": 297,
+          "name": "visibleFields",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-033"
+        },
+        {
+          "start": 299,
+          "end": 301,
+          "name": "visibleInputs",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-034"
+        },
+        {
+          "start": 303,
+          "end": 305,
+          "name": "knownInputs",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-035"
+        },
+        {
+          "start": 307,
+          "end": 323,
+          "name": "updateProfileImportSummary",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-036"
+        },
+        {
+          "start": 310,
+          "end": 314,
+          "name": "additional",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-037"
+        },
+        {
+          "start": 311,
+          "end": 314,
+          "name": "provided",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-038"
+        },
+        {
+          "start": 325,
+          "end": 333,
+          "name": "renderProfileImportFields",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-039"
+        },
+        {
+          "start": 328,
+          "end": 335,
+          "name": "additional",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-040"
+        },
+        {
+          "start": 335,
+          "end": 346,
+          "name": "visiblePrediction",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-041"
+        },
+        {
+          "start": 348,
+          "end": 352,
+          "name": "exportRecord",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-042"
+        },
+        {
+          "start": 354,
+          "end": 361,
+          "name": "dirtyResult",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-043"
+        },
+        {
+          "start": 363,
+          "end": 373,
+          "name": "populate",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-044"
+        },
+        {
+          "start": 375,
+          "end": 375,
+          "name": "payloadFromForm",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-045"
+        },
+        {
+          "start": 395,
+          "end": 401,
+          "name": "updateComparisonControls",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-046"
+        },
+        {
+          "start": 403,
+          "end": 412,
+          "name": "invalidateComparison",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-047"
+        },
+        {
+          "start": 414,
+          "end": 418,
+          "name": "resetComparison",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-048"
+        },
+        {
+          "start": 420,
+          "end": 457,
+          "name": "useComparisonProfile",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-049"
+        },
+        {
+          "start": 443,
+          "end": 454,
+          "name": "field",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-050"
+        },
+        {
+          "start": 459,
+          "end": 470,
+          "name": "scenarioProfile",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-051"
+        },
+        {
+          "start": 472,
+          "end": 476,
+          "name": "scoreChange",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-052"
+        },
+        {
+          "start": 478,
+          "end": 501,
+          "name": "renderComparison",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-053"
+        },
+        {
+          "start": 483,
+          "end": 499,
+          "name": "cards",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-054"
+        },
+        {
+          "start": 487,
+          "end": 492,
+          "name": "changed",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-055"
+        },
+        {
+          "start": 488,
+          "end": 492,
+          "name": "numberValue",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-056"
+        },
+        {
+          "start": 502,
+          "end": 502,
+          "name": "Supporting code 502-502",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-057"
+        },
+        {
+          "start": 503,
+          "end": 562,
+          "name": "compareScenarios",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-058"
+        },
+        {
+          "start": 526,
+          "end": 545,
+          "name": "results",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-059"
+        },
+        {
+          "start": 563,
+          "end": 563,
+          "name": "Supporting code 563-563",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-060"
+        },
+        {
+          "start": 564,
+          "end": 570,
+          "name": "testMetric",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-061"
+        },
+        {
+          "start": 571,
+          "end": 571,
+          "name": "Supporting code 571-571",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-062"
+        },
+        {
+          "start": 572,
+          "end": 574,
+          "name": "finalDecisions",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-063"
+        },
+        {
+          "start": 575,
+          "end": 575,
+          "name": "Supporting code 575-575",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-064"
+        },
+        {
+          "start": 576,
+          "end": 628,
+          "name": "renderPrediction",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-065"
+        },
+        {
+          "start": 587,
+          "end": 598,
+          "name": "noticeText",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-066"
+        },
+        {
+          "start": 590,
+          "end": 592,
+          "name": "field",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-067"
+        },
+        {
+          "start": 599,
+          "end": 614,
+          "name": "prediction",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-068"
+        },
+        {
+          "start": 629,
+          "end": 629,
+          "name": "Supporting code 629-629",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-069"
+        },
+        {
+          "start": 630,
+          "end": 655,
+          "name": "updateDashboardRevisionTimeline",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-070"
+        },
+        {
+          "start": 656,
+          "end": 656,
+          "name": "Supporting code 656-656",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-071"
+        },
+        {
+          "start": 657,
+          "end": 669,
+          "name": "recordInputValue",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-072"
+        },
+        {
+          "start": 670,
+          "end": 670,
+          "name": "Supporting code 670-670",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-073"
+        },
+        {
+          "start": 671,
+          "end": 719,
+          "name": "renderRecordPreview",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-074"
+        },
+        {
+          "start": 677,
+          "end": 685,
+          "name": "fieldMarkup",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-075"
+        },
+        {
+          "start": 680,
+          "end": 685,
+          "name": "fieldGroup",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-076"
+        },
+        {
+          "start": 681,
+          "end": 713,
+          "name": "fields",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-077"
+        },
+        {
+          "start": 720,
+          "end": 720,
+          "name": "Supporting code 720-720",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-078"
+        },
+        {
+          "start": 721,
+          "end": 747,
+          "name": "loadRevisionHistory",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-079"
+        },
+        {
+          "start": 748,
+          "end": 748,
+          "name": "Supporting code 748-748",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-080"
+        },
+        {
+          "start": 749,
+          "end": 755,
+          "name": "confusion",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-081"
+        },
+        {
+          "start": 756,
+          "end": 756,
+          "name": "Supporting code 756-756",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-082"
+        },
+        {
+          "start": 757,
+          "end": 780,
+          "name": "metricCard",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-083"
+        },
+        {
+          "start": 768,
+          "end": 772,
+          "name": "total",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-084"
+        },
+        {
+          "start": 781,
+          "end": 781,
+          "name": "Supporting code 781-781",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-085"
+        },
+        {
+          "start": 782,
+          "end": 787,
+          "name": "protocolText",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-086"
+        },
+        {
+          "start": 788,
+          "end": 788,
+          "name": "Supporting code 788-788",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-087"
+        },
+        {
+          "start": 789,
+          "end": 822,
+          "name": "renderMetrics",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-088"
+        },
+        {
+          "start": 823,
+          "end": 823,
+          "name": "Supporting code 823-823",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-089"
+        },
+        {
+          "start": 824,
+          "end": 843,
+          "name": "renderDataset",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-090"
+        },
+        {
+          "start": 844,
+          "end": 844,
+          "name": "Supporting code 844-844",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-091"
+        },
+        {
+          "start": 845,
+          "end": 885,
+          "name": "configurePersistence",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-092"
+        },
+        {
+          "start": 886,
+          "end": 886,
+          "name": "Supporting code 886-886",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-093"
+        },
+        {
+          "start": 887,
+          "end": 927,
+          "name": "loadHistory",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-094"
+        },
+        {
+          "start": 928,
+          "end": 928,
+          "name": "Supporting code 928-928",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-095"
+        },
+        {
+          "start": 929,
+          "end": 948,
+          "name": "readRecord",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-096"
+        },
+        {
+          "start": 949,
+          "end": 949,
+          "name": "Supporting code 949-949",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-097"
+        },
+        {
+          "start": 950,
+          "end": 975,
+          "name": "editRecord",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-098"
+        },
+        {
+          "start": 976,
+          "end": 976,
+          "name": "Supporting code 976-976",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-099"
+        },
+        {
+          "start": 977,
+          "end": 1040,
+          "name": "connect",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-100"
+        },
+        {
+          "start": 1041,
+          "end": 1080,
+          "name": "Supporting code 1041-1080",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-101"
+        },
+        {
+          "start": 1081,
+          "end": 1120,
+          "name": "Supporting code 1081-1120",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-102"
+        },
+        {
+          "start": 1121,
+          "end": 1137,
+          "name": "Supporting code 1121-1137",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-103"
+        },
+        {
+          "start": 1138,
+          "end": 1152,
+          "name": "names",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-104"
+        },
+        {
+          "start": 1139,
+          "end": 1152,
+          "name": "unknown",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-105"
+        },
+        {
+          "start": 1153,
+          "end": 1155,
+          "name": "Supporting code 1153-1155",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-106"
+        },
+        {
+          "start": 1156,
+          "end": 1160,
+          "name": "match",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-107"
+        },
+        {
+          "start": 1161,
+          "end": 1200,
+          "name": "Supporting code 1161-1200",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-108"
+        },
+        {
+          "start": 1201,
+          "end": 1223,
+          "name": "Supporting code 1201-1223",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-109"
+        },
+        {
+          "start": 1224,
+          "end": 1247,
+          "name": "loadIllustrativePreset",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-110"
+        },
+        {
+          "start": 1236,
+          "end": 1243,
+          "name": "dtiField",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-111"
+        },
+        {
+          "start": 1248,
+          "end": 1287,
+          "name": "Supporting code 1248-1287",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-112"
+        },
+        {
+          "start": 1288,
+          "end": 1327,
+          "name": "Supporting code 1288-1327",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-113"
+        },
+        {
+          "start": 1328,
+          "end": 1355,
+          "name": "Supporting code 1328-1355",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-114"
+        },
+        {
+          "start": 1356,
+          "end": 1369,
+          "name": "probeApi",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-115"
+        },
+        {
+          "start": 1358,
+          "end": 1368,
+          "name": "timeout",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-116"
+        },
+        {
+          "start": 1370,
+          "end": 1370,
+          "name": "Supporting code 1370-1370",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-117"
+        },
+        {
+          "start": 1371,
+          "end": 1393,
+          "name": "initializeConnection",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-118"
+        },
+        {
+          "start": 1394,
+          "end": 1399,
+          "name": "Supporting code 1394-1399",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_APP_JS-119"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "frontend/lending-club.css",
+      "hash": "401e933b587b947a5f3e6ab875ef2474d17a7f1e068287eaa34e14a26df8383a",
+      "line_count": 391,
+      "sections": [
+        {
+          "start": 1,
+          "end": 40,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-001"
+        },
+        {
+          "start": 41,
+          "end": 80,
+          "name": "Supporting code 41-80",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-002"
+        },
+        {
+          "start": 81,
+          "end": 120,
+          "name": "Supporting code 81-120",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-003"
+        },
+        {
+          "start": 121,
+          "end": 160,
+          "name": "Supporting code 121-160",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-004"
+        },
+        {
+          "start": 161,
+          "end": 200,
+          "name": "Supporting code 161-200",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-005"
+        },
+        {
+          "start": 201,
+          "end": 240,
+          "name": "Supporting code 201-240",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-006"
+        },
+        {
+          "start": 241,
+          "end": 280,
+          "name": "Supporting code 241-280",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-007"
+        },
+        {
+          "start": 281,
+          "end": 320,
+          "name": "Supporting code 281-320",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-008"
+        },
+        {
+          "start": 321,
+          "end": 360,
+          "name": "Supporting code 321-360",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-009"
+        },
+        {
+          "start": 361,
+          "end": 391,
+          "name": "Supporting code 361-391",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_LENDING_CLUB_CSS-010"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "frontend/browser-runtime.js",
+      "hash": "9ecd0bdef974fc484b45c3c5066175277302dc6b90ec662c0a5fbf8a1f95abfc",
+      "line_count": 316,
+      "sections": [
+        {
+          "start": 1,
+          "end": 9,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-001"
+        },
+        {
+          "start": 10,
+          "end": 313,
+          "name": "createBrowserRuntime",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-002"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "name": "fieldMap",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-003"
+        },
+        {
+          "start": 18,
+          "end": 28,
+          "name": "numericNames",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-004"
+        },
+        {
+          "start": 21,
+          "end": 28,
+          "name": "withStorageLock",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-005"
+        },
+        {
+          "start": 30,
+          "end": 42,
+          "name": "readDatabase",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-006"
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "name": "writeDatabase",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-007"
+        },
+        {
+          "start": 52,
+          "end": 88,
+          "name": "validateInputs",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-008"
+        },
+        {
+          "start": 56,
+          "end": 86,
+          "name": "unknown",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-009"
+        },
+        {
+          "start": 58,
+          "end": 86,
+          "name": "inputs",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-010"
+        },
+        {
+          "start": 79,
+          "end": 82,
+          "name": "match",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-011"
+        },
+        {
+          "start": 90,
+          "end": 94,
+          "name": "conflict",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-012"
+        },
+        {
+          "start": 96,
+          "end": 99,
+          "name": "routeParts",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-013"
+        },
+        {
+          "start": 101,
+          "end": 252,
+          "name": "request",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-014"
+        },
+        {
+          "start": 254,
+          "end": 264,
+          "name": "exportRecords",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-015"
+        },
+        {
+          "start": 266,
+          "end": 310,
+          "name": "importRecords",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-016"
+        },
+        {
+          "start": 314,
+          "end": 316,
+          "name": "Supporting code 314-316",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_BROWSER_RUNTIME_JS-017"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "frontend/browser_model.js",
+      "hash": "9744f2901b3ed3187a3014f20c943a6bbe839e43de6ce268f09702d9ae263389",
+      "line_count": 151,
+      "sections": [
+        {
+          "start": 1,
+          "end": 10,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-001"
+        },
+        {
+          "start": 11,
+          "end": 22,
+          "name": "modelBytes",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-002"
+        },
+        {
+          "start": 17,
+          "end": 23,
+          "name": "packed",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-003"
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "name": "categoryCode",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-004"
+        },
+        {
+          "start": 31,
+          "end": 44,
+          "name": "walk",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-005"
+        },
+        {
+          "start": 45,
+          "end": 68,
+          "name": "approvalInput",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-006"
+        },
+        {
+          "start": 47,
+          "end": 50,
+          "name": "raw",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-007"
+        },
+        {
+          "start": 51,
+          "end": 55,
+          "name": "categoryCodes",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-008"
+        },
+        {
+          "start": 52,
+          "end": 55,
+          "name": "numeric",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-009"
+        },
+        {
+          "start": 56,
+          "end": 60,
+          "name": "missing",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-010"
+        },
+        {
+          "start": 69,
+          "end": 93,
+          "name": "repaymentInput",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-011"
+        },
+        {
+          "start": 72,
+          "end": 75,
+          "name": "raw",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-012"
+        },
+        {
+          "start": 76,
+          "end": 84,
+          "name": "missing",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-013"
+        },
+        {
+          "start": 77,
+          "end": 84,
+          "name": "numeric",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-014"
+        },
+        {
+          "start": 85,
+          "end": 91,
+          "name": "categories",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-015"
+        },
+        {
+          "start": 94,
+          "end": 141,
+          "name": "predict",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-016"
+        },
+        {
+          "start": 142,
+          "end": 151,
+          "name": "Supporting code 142-151",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_BROWSER_MODEL_JS-017"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "frontend/field-copy.js",
+      "hash": "bab7652d2ba5025847809e4c601c1280d8a379f074a3ba2fc8042931f94707f6",
+      "line_count": 76,
+      "sections": [
+        {
+          "start": 1,
+          "end": 40,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_FIELD_COPY_JS-001"
+        },
+        {
+          "start": 41,
+          "end": 76,
+          "name": "Supporting code 41-76",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_FIELD_COPY_JS-002"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "frontend/profile-import.js",
+      "hash": "04594647a6de813edbeeb80a418ec8f449a0042ddcda8f58c8e897d64456f5d2",
+      "line_count": 22,
+      "sections": [
+        {
+          "start": 1,
+          "end": 3,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_PROFILE_IMPORT_JS-001"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "name": "knownInputs",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_PROFILE_IMPORT_JS-002"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "name": "names",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_PROFILE_IMPORT_JS-003"
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "name": "payloadWithHiddenFields",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_PROFILE_IMPORT_JS-004"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "name": "names",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_PROFILE_IMPORT_JS-005"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "name": "payload",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_PROFILE_IMPORT_JS-006"
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "name": "Supporting code 18-22",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_PROFILE_IMPORT_JS-007"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "frontend/repayment-planner.js",
+      "hash": "c32a83a6dfaeee873659e960ed6e49961a8c31cd50ed2d2716c7b08861f64d77",
+      "line_count": 268,
+      "sections": [
+        {
+          "start": 1,
+          "end": 3,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-001"
+        },
+        {
+          "start": 4,
+          "end": 12,
+          "name": "finiteNumber",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-002"
+        },
+        {
+          "start": 13,
+          "end": 13,
+          "name": "Supporting code 13-13",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-003"
+        },
+        {
+          "start": 14,
+          "end": 31,
+          "name": "calculateLoan",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-004"
+        },
+        {
+          "start": 32,
+          "end": 32,
+          "name": "Supporting code 32-32",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-005"
+        },
+        {
+          "start": 33,
+          "end": 41,
+          "name": "calculateBudget",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-006"
+        },
+        {
+          "start": 42,
+          "end": 44,
+          "name": "Supporting code 42-44",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-007"
+        },
+        {
+          "start": 45,
+          "end": 263,
+          "name": "mount",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-008"
+        },
+        {
+          "start": 51,
+          "end": 55,
+          "name": "byId",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-009"
+        },
+        {
+          "start": 75,
+          "end": 81,
+          "name": "money",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-010"
+        },
+        {
+          "start": 76,
+          "end": 81,
+          "name": "node",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-011"
+        },
+        {
+          "start": 82,
+          "end": 85,
+          "name": "listen",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-012"
+        },
+        {
+          "start": 86,
+          "end": 89,
+          "name": "setStatus",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-013"
+        },
+        {
+          "start": 90,
+          "end": 95,
+          "name": "clearValidity",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-014"
+        },
+        {
+          "start": 91,
+          "end": 95,
+          "name": "invalidate",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-015"
+        },
+        {
+          "start": 96,
+          "end": 105,
+          "name": "syncToggles",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-016"
+        },
+        {
+          "start": 106,
+          "end": 110,
+          "name": "entry",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-017"
+        },
+        {
+          "start": 111,
+          "end": 125,
+          "name": "budgetResult",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-018"
+        },
+        {
+          "start": 126,
+          "end": 148,
+          "name": "loanCard",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-019"
+        },
+        {
+          "start": 149,
+          "end": 187,
+          "name": "comparisonTable",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-020"
+        },
+        {
+          "start": 188,
+          "end": 199,
+          "name": "readNumber",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-021"
+        },
+        {
+          "start": 200,
+          "end": 232,
+          "name": "submit",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-022"
+        },
+        {
+          "start": 233,
+          "end": 245,
+          "name": "copyAssessment",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-023"
+        },
+        {
+          "start": 257,
+          "end": 260,
+          "name": "unmount",
+          "kind": "Function",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-024"
+        },
+        {
+          "start": 264,
+          "end": 268,
+          "name": "Supporting code 264-268",
+          "kind": "Code block",
+          "id": "SRC-FRONTEND_REPAYMENT_PLANNER_JS-025"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "models/train_and_evaluate.py",
+      "hash": "2bbcf7c890fe333e0bdcd26dd9f15395b46ab682a2c750d6ac426585e072bee4",
+      "line_count": 338,
+      "sections": [
+        {
+          "start": 1,
+          "end": 36,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-001"
+        },
+        {
+          "start": 37,
+          "end": 59,
+          "name": "parse_args",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-002"
+        },
+        {
+          "start": 60,
+          "end": 61,
+          "name": "Supporting code 60-61",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-003"
+        },
+        {
+          "start": 62,
+          "end": 68,
+          "name": "application_label",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-004"
+        },
+        {
+          "start": 69,
+          "end": 70,
+          "name": "Supporting code 69-70",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-005"
+        },
+        {
+          "start": 71,
+          "end": 77,
+          "name": "repayment_label",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-006"
+        },
+        {
+          "start": 78,
+          "end": 79,
+          "name": "Supporting code 78-79",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-007"
+        },
+        {
+          "start": 80,
+          "end": 92,
+          "name": "feature_value",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-008"
+        },
+        {
+          "start": 93,
+          "end": 94,
+          "name": "Supporting code 93-94",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-009"
+        },
+        {
+          "start": 95,
+          "end": 103,
+          "name": "reservoir_add",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-010"
+        },
+        {
+          "start": 104,
+          "end": 105,
+          "name": "Supporting code 104-105",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-011"
+        },
+        {
+          "start": 106,
+          "end": 143,
+          "name": "load_samples",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-012"
+        },
+        {
+          "start": 144,
+          "end": 145,
+          "name": "Supporting code 144-145",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-013"
+        },
+        {
+          "start": 146,
+          "end": 163,
+          "name": "split_samples",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-014"
+        },
+        {
+          "start": 164,
+          "end": 165,
+          "name": "Supporting code 164-165",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-015"
+        },
+        {
+          "start": 166,
+          "end": 179,
+          "name": "build_pipeline",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-016"
+        },
+        {
+          "start": 180,
+          "end": 181,
+          "name": "Supporting code 180-181",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-017"
+        },
+        {
+          "start": 182,
+          "end": 198,
+          "name": "metrics_at_threshold",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-018"
+        },
+        {
+          "start": 199,
+          "end": 200,
+          "name": "Supporting code 199-200",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-019"
+        },
+        {
+          "start": 201,
+          "end": 212,
+          "name": "select_cost_threshold",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-020"
+        },
+        {
+          "start": 213,
+          "end": 214,
+          "name": "Supporting code 213-214",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-021"
+        },
+        {
+          "start": 215,
+          "end": 279,
+          "name": "train_target",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-022"
+        },
+        {
+          "start": 280,
+          "end": 281,
+          "name": "Supporting code 280-281",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-023"
+        },
+        {
+          "start": 282,
+          "end": 334,
+          "name": "main",
+          "kind": "Function",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-024"
+        },
+        {
+          "start": 335,
+          "end": 338,
+          "name": "Supporting code 335-338",
+          "kind": "Code block",
+          "id": "SRC-MODELS_TRAIN_AND_EVALUATE_PY-025"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "models/export_browser_model.py",
+      "hash": "25dccdcd09e3d4a6c1086cf56a0d968272826f231e4ad89c99cde8b3667b3040",
+      "line_count": 313,
+      "sections": [
+        {
+          "start": 1,
+          "end": 22,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-001"
+        },
+        {
+          "start": 23,
+          "end": 34,
+          "name": "json_safe",
+          "kind": "Function",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-002"
+        },
+        {
+          "start": 35,
+          "end": 36,
+          "name": "Supporting code 35-36",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-003"
+        },
+        {
+          "start": 37,
+          "end": 49,
+          "name": "append_tree",
+          "kind": "Function",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-004"
+        },
+        {
+          "start": 50,
+          "end": 51,
+          "name": "Supporting code 50-51",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-005"
+        },
+        {
+          "start": 52,
+          "end": 65,
+          "name": "aggregate_importance",
+          "kind": "Function",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-006"
+        },
+        {
+          "start": 66,
+          "end": 67,
+          "name": "Supporting code 66-67",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-007"
+        },
+        {
+          "start": 68,
+          "end": 300,
+          "name": "export",
+          "kind": "Function",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-008"
+        },
+        {
+          "start": 301,
+          "end": 302,
+          "name": "Supporting code 301-302",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-009"
+        },
+        {
+          "start": 303,
+          "end": 309,
+          "name": "main",
+          "kind": "Function",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-010"
+        },
+        {
+          "start": 310,
+          "end": 313,
+          "name": "Supporting code 310-313",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXPORT_BROWSER_MODEL_PY-011"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "models/example_input.json",
+      "hash": "0027bfa480e424067fe1751c20f5f84ec542198745b6ebeb05d32b9949dee2cc",
+      "line_count": 109,
+      "sections": [
+        {
+          "start": 1,
+          "end": 40,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXAMPLE_INPUT_JSON-001"
+        },
+        {
+          "start": 41,
+          "end": 80,
+          "name": "Supporting code 41-80",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXAMPLE_INPUT_JSON-002"
+        },
+        {
+          "start": 81,
+          "end": 109,
+          "name": "Supporting code 81-109",
+          "kind": "Code block",
+          "id": "SRC-MODELS_EXAMPLE_INPUT_JSON-003"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "tests/test_integration.py",
+      "hash": "ecf17a513f6bc21456365d98def728186fc34cc408f163f2f4ff8fa515d1db26",
+      "line_count": 263,
+      "sections": [
+        {
+          "start": 1,
+          "end": 29,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-001"
+        },
+        {
+          "start": 30,
+          "end": 36,
+          "name": "client",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-002"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "name": "Supporting code 37-38",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-003"
+        },
+        {
+          "start": 39,
+          "end": 41,
+          "name": "example_profile",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-004"
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "name": "Supporting code 42-43",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-005"
+        },
+        {
+          "start": 44,
+          "end": 47,
+          "name": "test_mysql_demo_url_uses_loopback_pymysql_and_empty_app_password",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-006"
+        },
+        {
+          "start": 48,
+          "end": 49,
+          "name": "Supporting code 48-49",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-007"
+        },
+        {
+          "start": 50,
+          "end": 66,
+          "name": "test_startup_rejects_incompatible_saved_model",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-008"
+        },
+        {
+          "start": 51,
+          "end": 56,
+          "name": "load_incompatible_model",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-009"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "name": "Supporting code 67-68",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-010"
+        },
+        {
+          "start": 69,
+          "end": 76,
+          "name": "create_record",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-011"
+        },
+        {
+          "start": 77,
+          "end": 78,
+          "name": "Supporting code 77-78",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-012"
+        },
+        {
+          "start": 79,
+          "end": 109,
+          "name": "test_prediction_endpoint_accepts_simplified_and_full_profiles",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-013"
+        },
+        {
+          "start": 110,
+          "end": 111,
+          "name": "Supporting code 110-111",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-014"
+        },
+        {
+          "start": 112,
+          "end": 135,
+          "name": "test_saved_assessment_crud_and_revision_history",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-015"
+        },
+        {
+          "start": 136,
+          "end": 137,
+          "name": "Supporting code 136-137",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-016"
+        },
+        {
+          "start": 138,
+          "end": 153,
+          "name": "test_concurrent_updates_allocate_unique_ordered_revisions",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-017"
+        },
+        {
+          "start": 142,
+          "end": 145,
+          "name": "update",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-018"
+        },
+        {
+          "start": 154,
+          "end": 155,
+          "name": "Supporting code 154-155",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-019"
+        },
+        {
+          "start": 156,
+          "end": 158,
+          "name": "test_revision_allocator_uses_a_mysql_row_lock",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-020"
+        },
+        {
+          "start": 159,
+          "end": 160,
+          "name": "Supporting code 159-160",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-021"
+        },
+        {
+          "start": 161,
+          "end": 172,
+          "name": "test_scenario_profiles_are_scored_independently",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-022"
+        },
+        {
+          "start": 173,
+          "end": 174,
+          "name": "Supporting code 173-174",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-023"
+        },
+        {
+          "start": 175,
+          "end": 191,
+          "name": "test_repayment_planner_calculations",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-024"
+        },
+        {
+          "start": 192,
+          "end": 193,
+          "name": "Supporting code 192-193",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-025"
+        },
+        {
+          "start": 194,
+          "end": 209,
+          "name": "test_full_profile_import_keeps_hidden_fields_and_clears_visible_values",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-026"
+        },
+        {
+          "start": 210,
+          "end": 211,
+          "name": "Supporting code 210-211",
+          "kind": "Code block",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-027"
+        },
+        {
+          "start": 212,
+          "end": 263,
+          "name": "test_training_script_writes_reproducible_evaluation_and_candidate",
+          "kind": "Function",
+          "id": "SRC-TESTS_TEST_INTEGRATION_PY-028"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "tests/browser-runtime.test.js",
+      "hash": "0b95a61b1d8666904d6c2fcafce31a345d55fd3bd381b624a6b3ce563ad377c6",
+      "line_count": 78,
+      "sections": [
+        {
+          "start": 1,
+          "end": 25,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-TESTS_BROWSER_RUNTIME_TEST_JS-001"
+        },
+        {
+          "start": 26,
+          "end": 39,
+          "name": "simplified",
+          "kind": "Function",
+          "id": "SRC-TESTS_BROWSER_RUNTIME_TEST_JS-002"
+        },
+        {
+          "start": 40,
+          "end": 78,
+          "name": "Supporting code 40-78",
+          "kind": "Code block",
+          "id": "SRC-TESTS_BROWSER_RUNTIME_TEST_JS-003"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "hash": "85fa794439852d4d71b0cf526029e342f90410baa04b09dce01605d44c8d677d",
+      "line_count": 130,
+      "sections": [
+        {
+          "start": 1,
+          "end": 40,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-DOCS_ARCHITECTURE_MD-001"
+        },
+        {
+          "start": 41,
+          "end": 80,
+          "name": "Supporting code 41-80",
+          "kind": "Code block",
+          "id": "SRC-DOCS_ARCHITECTURE_MD-002"
+        },
+        {
+          "start": 81,
+          "end": 120,
+          "name": "Supporting code 81-120",
+          "kind": "Code block",
+          "id": "SRC-DOCS_ARCHITECTURE_MD-003"
+        },
+        {
+          "start": 121,
+          "end": 130,
+          "name": "Supporting code 121-130",
+          "kind": "Code block",
+          "id": "SRC-DOCS_ARCHITECTURE_MD-004"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "docs/ML_TRAINING.md",
+      "hash": "393f455afd043029c056176ea9853d227d2dffde106b1ac2c8adf57e56fbb84a",
+      "line_count": 47,
+      "sections": [
+        {
+          "start": 1,
+          "end": 40,
+          "name": "Module setup / supporting code",
+          "kind": "Code block",
+          "id": "SRC-DOCS_ML_TRAINING_MD-001"
+        },
+        {
+          "start": 41,
+          "end": 47,
+          "name": "Supporting code 41-47",
+          "kind": "Code block",
+          "id": "SRC-DOCS_ML_TRAINING_MD-002"
+        }
+      ],
+      "kind": "text"
+    },
+    {
+      "path": "models/model.pkl",
+      "hash": "446d7d961d84bbf7ac2f664abb98f2fdc7e66a34f70f190c03aa9f425887b0c4",
+      "line_count": null,
+      "sections": [],
+      "kind": "binary"
+    },
+    {
+      "path": "frontend/assets/workplace.jpg",
+      "hash": "855ba2950b6d79f3e73c49eb55b52bcc7d0b624083cfc25883a02104beb617f5",
+      "line_count": null,
+      "sections": [],
+      "kind": "binary"
+    },
+    {
+      "path": "app/.env",
+      "hash": null,
+      "line_count": null,
+      "sections": [],
+      "kind": "secret-config"
+    }
+  ],
+  "missing_referenced_paths": [
+    "index.html",
+    ".gitignore",
+    "docs/MYSQL_SETUP.md",
+    "app/requirements-dev.txt",
+    ".github/workflows/pages.yml",
+    "models/metrics.json",
+    "app/.python-version",
+    "app/.gitignore"
+  ]
+}
